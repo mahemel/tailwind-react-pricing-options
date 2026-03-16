@@ -1,0 +1,46 @@
+{
+  "pricingOptions": [
+    {
+      "id": 1,
+      "name": "Basic Plan",
+      "price": 19,
+      "duration": "month",
+      "description": "Perfect for beginners starting their fitness journey.",
+      "features": [
+        "Access to gym equipment",
+        "Locker room access",
+        "1 free fitness assessment",
+        "Open gym hours"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Standard Plan",
+      "price": 39,
+      "duration": "month",
+      "description": "Ideal for regular gym members who want more support.",
+      "features": [
+        "All Basic plan features",
+        "Group fitness classes",
+        "Personal workout plan",
+        "Access to cardio zone",
+        "Free WiFi"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Premium Plan",
+      "price": 59,
+      "duration": "month",
+      "description": "Best for serious fitness enthusiasts.",
+      "features": [
+        "All Standard plan features",
+        "Unlimited group classes",
+        "2 personal training sessions per month",
+        "Sauna and spa access",
+        "Nutrition consultation",
+        "Priority support"
+      ]
+    }
+  ]
+}
